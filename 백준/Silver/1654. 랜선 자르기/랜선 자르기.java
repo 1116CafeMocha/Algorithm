@@ -38,7 +38,7 @@ public class Main {
 				count += lan[i]/mid;
 				if(count >= N) {
 					flag = true;
-					answer = Math.max(answer, mid);
+					answer = mid;
 					break;
 				}
 				if(lan[i]<mid) break;
