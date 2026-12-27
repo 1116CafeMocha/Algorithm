@@ -1,6 +1,9 @@
 import java.io.*;
 import java.util.StringTokenizer;
 
+// 실제 값을 만들고 수행했더니 출력 초과도 나고 문제가 있었음.
+// 자릿수의 최대공약수 구하고 그만큼 1 붙여주기로 해결!
+
 public class Main {
 
     public static void main(String[] args) throws IOException {
