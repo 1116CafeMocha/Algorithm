@@ -1,20 +1,21 @@
 import java.io.*;
 
 public class Main {
+    static final int MAX = 1_000_000;
 
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader((System.in)));
         BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 
-        long[] arr = new long[1_000_001];
+        long[] arr = new long[MAX + 1];
 
-        for(int i=1; i<=1_000_000; i++){
-            for(int j=i; j<=1_000_000; j+=i){
+        for(int i=1; i<=MAX; i++){
+            for(int j=i; j<=MAX; j+=i){
                 arr[j]+=i;
             }
         }
 
-        for(int i=1; i<=1_000_000; i++) arr[i] += arr[i-1];
+        for(int i=1; i<=MAX; i++) arr[i] += arr[i-1];
 
         int T = Integer.parseInt(br.readLine());
         while(T-- > 0){
